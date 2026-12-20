@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "Profiles": [
+    {
+      "Name": "ברכון 10x15 ללא שוליים",
+      "Group": "Epson L8050 – ברכונים",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#7A1F3D",
+      "Notes": "מדפסת: EPSON L8050\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 10x15 ס\"מ (4x6 אינץ'), ללא שוליים (Borderless) ✔\r\n• Expansion (הגדלה לשוליים): Min / מינימום\r\n• Paper Type: Photo Paper Glossy\r\n• Quality: High (במק: Quality)\r\n• Color Correction: Custom → Color Controls, Color Mode: EPSON Vivid, כל הסליידרים 0\r\n• Mirror Image: כבוי\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "ברכון 10x15 צבע ניטרלי (sRGB)",
+      "Group": "Epson L8050 – ברכונים",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#7A1F3D",
+      "Notes": "מדפסת: EPSON L8050\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 10x15 ס\"מ (4x6 אינץ'), ללא שוליים (Borderless) ✔\r\n• Expansion (הגדלה לשוליים): Min / מינימום\r\n• Paper Type: Photo Paper Glossy\r\n• Quality: High (במק: Quality)\r\n• Color Correction: Custom → Color Controls, Color Mode: EPSON Standard (sRGB), כל הסליידרים 0\r\n• Mirror Image: כבוי\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "ברכונים A4 ללא שוליים",
+      "Group": "Epson L8050 – ברכונים",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#7A1F3D",
+      "Notes": "מדפסת: EPSON L8050\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: A4, ללא שוליים (Borderless) ✔\r\n• Expansion (הגדלה לשוליים): Min / מינימום\r\n• Paper Type: Photo Paper Glossy\r\n• Quality: High (במק: Quality)\r\n• Color Correction: Custom → Color Controls, Color Mode: EPSON Vivid, כל הסליידרים 0\r\n• Mirror Image: כבוי\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "ברכון 10x15 ללא שוליים",
+      "Group": "Epson L1250 – ברכונים",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#9C4A1A",
+      "Notes": "מדפסת: EPSON L1250\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 10x15 ס\"מ (4x6 אינץ'), ללא שוליים (Borderless) ✔\r\n• Expansion (הגדלה לשוליים): Min / מינימום\r\n• Paper Type: Photo Paper Glossy\r\n• Quality: High (במק: Quality)\r\n• Color Correction: Custom → Color Controls, Color Mode: EPSON Vivid, כל הסליידרים 0\r\n• Mirror Image: כבוי\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "ברכון 10x15 DNP",
+      "Group": "DNP DS-RX1 (פוטו)",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#1F4E7A",
+      "Notes": "מדפסת: DNP DS-RX1\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 6x4 (10x15 ס\"מ)\r\n• רזולוציה: 300x600 dpi (איכות גבוהה)\r\n• תיקוני צבע: כבויים (ברירת מחדל)\r\n\r\nאיפה בדרייבר של DNP בווינדוס: Printing Preferences → Paper Size: (PC) 6x4 / 152x102 ; Print Quality / Resolution: 300x600 (HQ / Fine) ; Advanced / Color Adjustment לסליידרים.\r\n"
+    },
+    {
+      "Name": "DNP 10x15 רקע בהיר",
+      "Group": "DNP DS-RX1 (פוטו)",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#1F4E7A",
+      "Notes": "מדפסת: DNP DS-RX1\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 6x4 (10x15 ס\"מ)\r\n• רזולוציה: 300x600 dpi (איכות גבוהה)\r\n• תיקוני צבע: Saturation +20, כל השאר 0\r\n\r\nאיפה בדרייבר של DNP בווינדוס: Printing Preferences → Paper Size: (PC) 6x4 / 152x102 ; Print Quality / Resolution: 300x600 (HQ / Fine) ; Advanced / Color Adjustment לסליידרים.\r\n"
+    },
+    {
+      "Name": "DNP תיקון צבע ניטרלי",
+      "Group": "DNP DS-RX1 (פוטו)",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "FillPaper",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#1F4E7A",
+      "Notes": "מדפסת: DNP DS-RX1\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• גודל נייר: 6x4 (10x15 ס\"מ)\r\n• רזולוציה: 300x600 dpi (איכות גבוהה)\r\n• תיקוני צבע: Brightness +10, Contrast -5, Saturation -10, Red +5, Green 0, Blue 0, Gamma 0\r\n\r\nאיפה בדרייבר של DNP בווינדוס: Printing Preferences → Paper Size: (PC) 6x4 / 152x102 ; Print Quality / Resolution: 300x600 (HQ / Fine) ; Advanced / Color Adjustment לסליידרים.\r\n"
+    },
+    {
+      "Name": "סובלימציה רשמי A4",
+      "Group": "סובלימציה – Epson L3250",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "ActualSize",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#2E6B3A",
+      "Notes": "מדפסת: EPSON L3250 (דיו סובלימציה)\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• Paper Type: Epson Matte\r\n• Quality: Best/הגבוהה ביותר (במק: High Quality)\r\n• Paper Size: A4, עם שוליים (לא Borderless)\r\n• Mirror Image: מופעל ✔ (חובה לסובלימציה)\r\n• Color Controls, Color Mode: EPSON Vivid\r\n• Brightness +8, Contrast 0, Saturation -10, Cyan +4, Magenta -8, Yellow +2\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "סובלימציה תכלת A4",
+      "Group": "סובלימציה – Epson L3250",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "ActualSize",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#2E6B3A",
+      "Notes": "מדפסת: EPSON L3250 (דיו סובלימציה)\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• Paper Type: Epson Matte\r\n• Quality: Best/הגבוהה ביותר (במק: High Quality)\r\n• Paper Size: A4, עם שוליים (לא Borderless)\r\n• Mirror Image: מופעל ✔ (חובה לסובלימציה)\r\n• Color Controls, Color Mode: EPSON Vivid\r\n• Brightness +8, Contrast 0, Saturation +4, Cyan +5, Magenta +5, Yellow -5\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "סובלימציה רשמי A4",
+      "Group": "סובלימציה – Epson L3350",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "ActualSize",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#2E6B3A",
+      "Notes": "מדפסת: EPSON L3350 (דיו סובלימציה)\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• Paper Type: Plain paper\r\n• Quality: High (במק: Quality)\r\n• Paper Size: A4, עם שוליים (לא Borderless)\r\n• Mirror Image: מופעל ✔ (חובה לסובלימציה)\r\n• Color Controls, Color Mode: EPSON Vivid\r\n• Brightness +8, Contrast 0, Saturation -10, Cyan +4, Magenta -8, Yellow +2\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    },
+    {
+      "Name": "סובלימציה תכלת",
+      "Group": "סובלימציה – Epson L3350",
+      "PrinterName": "",
+      "DevMode": null,
+      "Fit": "ActualSize",
+      "AutoRotate": true,
+      "MirrorInApp": false,
+      "DefaultCopies": 1,
+      "Color": "#2E6B3A",
+      "Notes": "מדפסת: EPSON L3350 (דיו סובלימציה)\r\n\r\nמה להגדיר (מתוך הפרופיל במק):\r\n• Paper Type: Plain paper\r\n• Quality: Standard/Fine (במק: Fine)\r\n• גודל נייר: במק הוגדר גודל מותאם אישית (Custom) – לבדוק במק איזה גודל ולהגדיר אותו גם בווינדוס\r\n• Mirror Image: מופעל ✔ (חובה לסובלימציה)\r\n• Color Controls, Color Mode: EPSON Vivid\r\n• Brightness +8, Contrast 0, Saturation +4, Cyan +5, Magenta +5, Yellow -5\r\n\r\nאיפה בדרייבר של אפסון בווינדוס:\r\n• לשונית Main: Paper Source / Paper Size / Borderless / Paper Type / Quality\r\n• לשונית More Options: Color Correction = Custom → Advanced: Color Management = Color Controls, Color Mode = EPSON Vivid/Standard, סליידרים Brightness/Contrast/Saturation/Cyan/Magenta/Yellow\r\n• Mirror Image נמצא בלשונית More Options\r\n• אחרי הבחירה: OK. אפשר גם לשמור Preset בתוך הדרייבר (Add/Remove Presets) כגיבוי.\r\n\r\n"
+    }
+  ]
+}
